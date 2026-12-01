@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta name="theme-color" content="#0A2A6E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CJ Car Rentals">
+  <meta property="og:locale" content="en_PH">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <!--@schema:vehicle-->
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="vehicle">
+<!--@header:vehicles-->
+<main id="main">
+<!--@vehicle-body-->
+</main>
+<!--@footer-->
+<dialog class="lightbox" data-lightbox-dialog aria-label="Photo viewer">
+  <button class="lb-btn lb-close" type="button" data-lb-close aria-label="Close photo viewer"><!--@icon:x--></button>
+  <button class="lb-btn lb-prev" type="button" data-lb-prev aria-label="Previous photo"><!--@icon:left--></button>
+  <figure class="lb-figure">
+    <img data-lb-img alt="">
+    <figcaption data-lb-caption></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" type="button" data-lb-next aria-label="Next photo"><!--@icon:right--></button>
+</dialog>
+</body>
+</html>

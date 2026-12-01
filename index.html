@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car Rental Iligan City | Self-Drive &amp; With Driver | CJ Car Rentals</title>
+  <meta name="description" content="CJ Car Rentals offers self-drive and with-driver car rental in Iligan City. Sedans, SUVs, 7-seater MPVs, pickup trucks and 12 to 15-seater vans from {{minRate}}/day. Airport pick-up available. Inquire today.">
+  <link rel="canonical" href="{{url}}/">
+  <meta name="theme-color" content="#0A2A6E">
+  <meta name="geo.region" content="PH-LAN">
+  <meta name="geo.placename" content="Iligan City">
+  <meta name="geo.position" content="{{lat}};{{lng}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CJ Car Rentals">
+  <meta property="og:locale" content="en_PH">
+  <meta property="og:title" content="CJ Car Rentals | Car Rental in Iligan City">
+  <meta property="og:description" content="Self-drive and with-driver car rental in Iligan City. Sedans, SUVs, MPVs, pickup trucks and vans. Send a booking inquiry in minutes.">
+  <meta property="og:url" content="{{url}}/">
+  <meta property="og:image" content="{{url}}/images/og-cj-car-rentals.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CJ Car Rentals van, SUV and sedan in Iligan City">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <!--@schema:home-->
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="home">
+<!--@header:home-->
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-media">
+      <!--@img:hero-->
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-light">Car rental in Iligan City</p>
+        <h1 id="hero-title">Your Journey Starts Here.</h1>
+        <p class="hero-lead">Find the right ride for every journey. From <span class="nw">fuel-efficient</span> sedans, SUVs and <span class="nw">7-seater</span> MPVs to rugged pickups and <span class="nw">15-seater</span> vans, CJ Car Rentals makes traveling around Iligan and beyond easier.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-yellow btn-lg" href="#vehicles">Explore Our Vehicles</a>
+          <a class="btn btn-outline-light btn-lg" href="#book">Book Your Ride</a>
+        </div>
+        <ul class="hero-facts">
+          <li><!--@icon:key--><span>Self-drive or with driver</span></li>
+          <li><!--@icon:plane--><span>Airport pick-up and drop-off</span></li>
+          <li><!--@icon:clock--><span>{{hours}}</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK INQUIRY -->
+  <section class="quick" aria-labelledby="quick-title">
+    <div class="wrap">
+      <form class="quick-form" data-quick-form novalidate>
+        <h2 id="quick-title" class="quick-title">Start your inquiry</h2>
+        <div class="quick-fields">
+          <div class="qfield">
+            <label for="q-vehicle">Vehicle</label>
+            <select id="q-vehicle" name="vehicle">
+              <option value="">Any vehicle</option>
+              <!--@vehicle-options-->
+            </select>
+          </div>
+          <div class="qfield">
+            <label for="q-type">Rental type</label>
+            <select id="q-type" name="rentalType">
+              <option value="">Choose</option>
+              <option>Self-drive</option>
+              <option>With driver</option>
+            </select>
+          </div>
+          <div class="qfield">
+            <label for="q-pickup">Pickup date</label>
+            <input id="q-pickup" name="pickupDate" type="date">
+          </div>
+          <div class="qfield">
+            <label for="q-return">Return date</label>
+            <input id="q-return" name="returnDate" type="date">
+          </div>
+          <button class="btn btn-yellow quick-submit" type="submit">Continue <!--@icon:arrow--></button>
+        </div>
+        <p class="quick-error" data-quick-error role="alert"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- VEHICLES -->
+  <section class="section section-light fleet" id="vehicles" aria-labelledby="vehicles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Our Vehicles</p>
+          <h2 id="vehicles-title">{{count}} vehicles, one for every kind of trip.</h2>
+        </div>
+        <p class="section-intro">Every vehicle is available for self-drive or with a driver. Filter by type, pick a vehicle to see its details, then book it with your dates.</p>
+      </div>
+      <!--@fleet-->
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="wrap services-grid">
+      <div class="services-media">
+        <!--@img:services-->
+        <p class="media-caption">A CJ Car Rentals Hiace ready for a family trip.</p>
+      </div>
+      <div class="services-copy">
+        <p class="eyebrow">Rental Services</p>
+        <h2 id="services-title">Rental services built around the way you travel.</h2>
+        <ol class="service-list">
+          <li>
+            <!--@icon:key-->
+            <div><h3>Self-drive rental</h3><p>Drive yourself on your own schedule. Bring a valid driver's license and one government-issued ID.</p></div>
+          </li>
+          <li>
+            <!--@icon:wheel-->
+            <div><h3>Rental with driver</h3><p>Request a professional driver and simply enjoy the ride, ideal for unfamiliar routes, events and long days on the road.</p></div>
+          </li>
+          <li>
+            <!--@icon:plane-->
+            <div><h3>Airport <span class="nw">pick-up</span> and <span class="nw">drop-off</span></h3><p>Arrange pick-up or drop-off at the airport, within Iligan City limits, or collect from the CJ Car Rentals garage in Luinab.</p></div>
+          </li>
+          <li>
+            <!--@icon:users-->
+            <div><h3>Family and group travel</h3><p><span class="nw">7-seater</span> MPVs and 12 to <span class="nw">15-seater</span> Hiace vans for reunions, outings and trips with friends.</p></div>
+          </li>
+          <li>
+            <!--@icon:briefcase-->
+            <div><h3>Business, corporate and events</h3><p>Client visits, staff transport, executive travel and weddings, including the GL Grandia VIP van.</p></div>
+          </li>
+          <li>
+            <!--@icon:route-->
+            <div><h3><span class="nw">Out-of-town</span> and <span class="nw">long-term</span> rentals</h3><p>Trips within the city, outside Iligan or beyond the region, with flexible terms for short and long-term rentals.</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-cream how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">How renting works</p>
+          <h2 id="how-title">From inquiry to the open road in four steps.</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><span class="step-num">01</span><h3>Choose your vehicle</h3><p>Browse the fleet and pick the ride that fits your trip and group size.</p></li>
+        <li><span class="step-num">02</span><h3>Send your inquiry</h3><p>Share your dates and trip details by form, phone, SMS or Messenger.</p></li>
+        <li><span class="step-num">03</span><h3>Confirm and send requirements</h3><p>CJ Car Rentals confirms availability and your rate. Provide your driver's license and a valid ID.</p></li>
+        <li><span class="step-num">04</span><h3>Drive with confidence</h3><p>Pick up your vehicle or have it delivered, and enjoy a safe, worry-free trip.</p></li>
+      </ol>
+      <ul class="req-strip" aria-label="Rental requirements and terms">
+        <li><!--@icon:id--><span><strong>Requirements</strong>Driver's license plus one government ID</span></li>
+        <li><!--@icon:calendar--><span><strong>Rental period</strong>Charged on a per-day basis</span></li>
+        <li><!--@icon:cash--><span><strong>Payment</strong>Cash or bank transfer</span></li>
+        <li><!--@icon:fuel--><span><strong>Fuel</strong>Not included, shouldered by the renter</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section section-navy why" aria-labelledby="why-title">
+    <div class="wrap why-grid">
+      <div class="why-head">
+        <p class="eyebrow eyebrow-light">Why choose CJ Car Rentals</p>
+        <h2 id="why-title">A local rental company that keeps the trip simple.</h2>
+        <dl class="stats">
+          <div><dt>Happy customers</dt><dd>150+</dd></div>
+          <div><dt>Vehicle models</dt><dd>{{count}}</dd></div>
+          <div><dt>Seats in our largest van</dt><dd>15</dd></div>
+        </dl>
+      </div>
+      <ul class="why-list">
+        <li><!--@icon:car--><div><h3>Wide vehicle selection</h3><p>Sedans, SUVs, MPVs, pickup trucks and vans, from budget-friendly city drives to VIP group travel.</p></div></li>
+        <li><!--@icon:key--><div><h3>Self-drive or with driver</h3><p>Every vehicle can be rented either way, so you choose how you travel.</p></div></li>
+        <li><!--@icon:shield--><div><h3>Clean, <span class="nw">well-maintained</span> vehicles</h3><p>Vehicles are regularly inspected for safety and performance.</p></div></li>
+        <li><!--@icon:clock--><div><h3><span class="nw">On-time</span> <span class="nw">pick-up</span></h3><p>Reliable pick-up and drop-off, including airport transfers.</p></div></li>
+        <li><!--@icon:tag--><div><h3>Transparent pricing</h3><p>Starting rates are published for every vehicle, with no hidden fees.</p></div></li>
+        <li><!--@icon:wrench--><div><h3>Help when you need it</h3><p>Quick assistance and a replacement vehicle if a breakdown happens.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-media">
+        <!--@img:about-->
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About CJ Car Rentals</p>
+        <h2 id="about-title">A local fleet, rooted in Iligan City.</h2>
+        <p>CJ Car Rentals is a locally trusted car rental company based in Brgy. Luinab, Iligan City. It started with a simple goal: to make car rentals more reliable and accessible for both locals and visitors.</p>
+        <p>What began with just a few vehicles has grown into a fleet serving individuals, families and businesses across the city and nearby provinces, with well-maintained vehicles at affordable rates for business, leisure and special events.</p>
+        <blockquote class="mission">
+          <p>"To provide affordable, reliable, and customer-focused car rental services that make every trip safe, comfortable, and hassle-free."</p>
+          <cite>Our mission</cite>
+        </blockquote>
+        <ul class="about-meta">
+          <li><!--@icon:pin--><span>{{addr1}}, {{addr2}}</span></li>
+          <li><!--@icon:clock--><span>{{hours}}</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-light gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-title">On the road with our customers.</h2>
+        </div>
+        <p class="section-intro">Handovers, group trips and the fleet itself. Tap any photo to enlarge it.</p>
+      </div>
+      <ul class="g-grid">
+        <!--@gallery-->
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section-cream reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customer reviews</p>
+          <h2 id="reviews-title">What our customers say.</h2>
+        </div>
+        <a class="link-arrow" href="{{reviews}}" target="_blank" rel="noopener">Read more reviews on Google <!--@icon:external--></a>
+      </div>
+      <div class="review-grid">
+        <!--@reviews-->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">Good to know</p>
+        <h2 id="faq-title">Frequently asked questions.</h2>
+        <p>Can't find your answer? Call <a href="tel:{{phoneTel}}">{{phone}}</a> or <a href="{{messenger}}" target="_blank" rel="noopener">message us on Facebook</a>.</p>
+      </div>
+      <div class="faq-list">
+        <!--@faq-->
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK + CONTACT -->
+  <section class="section section-light book-section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap book-grid" id="book">
+      <div class="book-intro">
+        <p class="eyebrow">Contact and booking</p>
+        <h2 id="contact-title">Book your ride with CJ Car Rentals.</h2>
+        <p>Send a booking inquiry with your dates, or reach the team directly. CJ Car Rentals will confirm availability, your final rate and the requirements before anything is booked.</p>
+        <ul class="contact-list">
+          <li>
+            <!--@icon:phone-->
+            <div><span class="contact-label">Call or text</span><a href="tel:{{phoneTel}}">{{phone}}</a></div>
+          </li>
+          <li>
+            <!--@icon:mail-->
+            <div><span class="contact-label">Email</span><a class="break" href="mailto:{{email}}">{{email}}</a></div>
+          </li>
+          <li>
+            <!--@icon:messenger-->
+            <div><span class="contact-label">Facebook Messenger</span><a href="{{messenger}}" target="_blank" rel="noopener">m.me/cjcarrentalsiligan</a></div>
+          </li>
+          <li>
+            <!--@icon:pin-->
+            <div><span class="contact-label">Garage</span><a href="{{maps}}" target="_blank" rel="noopener">{{addr1}},<br>{{addr2}}, {{province}}</a></div>
+          </li>
+          <li>
+            <!--@icon:clock-->
+            <div><span class="contact-label">Business hours</span><span>{{hours}}</span></div>
+          </li>
+        </ul>
+        <div class="contact-ctas">
+          <a class="btn btn-navy" href="tel:{{phoneTel}}"><!--@icon:phone--> Call Now</a>
+          <a class="btn btn-outline" href="{{messenger}}" target="_blank" rel="noopener"><!--@icon:messenger--> Message on Facebook</a>
+          <a class="btn btn-outline" href="mailto:{{email}}?subject=Car%20rental%20inquiry"><!--@icon:mail--> Email Us</a>
+        </div>
+      </div>
+      <div class="form-panel">
+        <h3 class="form-title">Booking inquiry</h3>
+        <!--@form-->
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map" aria-label="Map to CJ Car Rentals">
+    <div class="map-frame" data-map data-src="https://maps.google.com/maps?q={{lat}},{{lng}}&amp;z=16&amp;output=embed">
+      <noscript><a href="{{maps}}">Open CJ Car Rentals in Google Maps</a></noscript>
+    </div>
+    <div class="map-card">
+      <p class="eyebrow">Find us</p>
+      <p class="map-addr"><strong>CJ Car Rentals</strong><br>{{addr1}},<br>{{addr2}}, {{province}}</p>
+      <a class="btn btn-yellow btn-sm" href="{{maps}}" target="_blank" rel="noopener">Get directions <!--@icon:arrow--></a>
+    </div>
+  </section>
+
+</main>
+
+<!--@footer-->
+
+<!-- Vehicle details dialog -->
+<dialog class="vdialog" data-vdialog aria-labelledby="vdialog-title">
+  <div class="vdialog-inner" data-vdialog-body></div>
+</dialog>
+
+<!-- Lightbox -->
+<dialog class="lightbox" data-lightbox-dialog aria-label="Photo viewer">
+  <button class="lb-btn lb-close" type="button" data-lb-close aria-label="Close photo viewer"><!--@icon:x--></button>
+  <button class="lb-btn lb-prev" type="button" data-lb-prev aria-label="Previous photo"><!--@icon:left--></button>
+  <figure class="lb-figure">
+    <img data-lb-img alt="">
+    <figcaption data-lb-caption></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" type="button" data-lb-next aria-label="Next photo"><!--@icon:right--></button>
+</dialog>
+</body>
+</html>
